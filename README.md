@@ -102,32 +102,28 @@ Pick at most one if you have time. We care more about a polished core than a spr
 
 ## Getting Started
 
-Create a virtual environment and install the package in editable mode:
+Install dependencies with `uv`:
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -e ".[dev]"
-```
-
-On Windows PowerShell:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -e ".[dev]"
+uv sync --extra dev
 ```
 
 Run the starter flow:
 
 ```bash
-python -m zenml_product_challenge.cli run --ticket-id t-001
+uv run python -m zenml_product_challenge.cli run --ticket-id t-001
 ```
 
 Run the tests:
 
 ```bash
-pytest
+uv run pytest
+```
+
+If you do not have `uv` installed yet:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 The starter tests describe the required contract. They are expected to fail until you implement checkpoint reuse.
