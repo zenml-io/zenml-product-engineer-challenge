@@ -126,7 +126,7 @@ If you do not have `uv` installed yet:
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-The starter tests describe the required contract. They are expected to fail until you implement checkpoint reuse.
+The starter tests describe the required contract. The starter suite should begin with one failing test: `test_resume_reuses_completed_checkpoints`. That failure is intentional and should pass once checkpoint reuse is implemented.
 
 ## Repository Structure
 
