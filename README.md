@@ -128,12 +128,6 @@ Run the tests:
 uv run pytest
 ```
 
-If you do not have `uv` installed yet:
-
-```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
 The starter tests describe the required contract. The starter suite should begin with one failing test: `test_resume_reuses_completed_checkpoints`. That failure is intentional and should pass once checkpoint reuse is implemented.
 
 ## Repository Structure
