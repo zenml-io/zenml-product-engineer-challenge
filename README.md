@@ -37,7 +37,7 @@ Requirements:
 - Use only local persistence. SQLite, JSON, JSONL, or another simple local format is fine if it is robust enough for this exercise.
 - Make checkpoint identity predictable enough that a developer can understand what will be reused. At minimum, checkpoint identity should account for the function name and serialized inputs so different inputs do not accidentally reuse stale outputs.
 - Do not re-run completed expensive work during resume.
-- Make it visible whether a checkpoint was executed or restored during the latest run.
+- Make it visible whether a checkpoint was executed or restored during the latest run. Store this as `last_action: "executed"` or `last_action: "restored"` on the checkpoint record.
 - Surface clear errors when a checkpoint cannot be restored.
 
 ### 2. Replay and inspection
@@ -112,6 +112,14 @@ Run the starter flow:
 
 ```bash
 uv run python -m zenml_product_challenge.cli run --ticket-id t-001
+```
+
+Simulate the crash/resume loop:
+
+```bash
+CRASH_AFTER_DRAFT=1 uv run python -m zenml_product_challenge.cli run --ticket-id t-001 --run-id demo-crash
+uv run python -m zenml_product_challenge.cli run --ticket-id t-001 --run-id demo-crash
+uv run python -m zenml_product_challenge.cli status --run-id demo-crash
 ```
 
 Run the tests:
