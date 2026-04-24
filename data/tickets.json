@@ -1,0 +1,20 @@
+[
+  {
+    "id": "t-001",
+    "subject": "Pipeline fails after my notebook kernel restarts",
+    "body": "I am running a multi-step agent workflow locally. It made an expensive API call, then crashed. How can I resume instead of starting over?",
+    "customer_tier": "community"
+  },
+  {
+    "id": "t-002",
+    "subject": "Need approval before sending generated replies",
+    "body": "Our support assistant can draft answers, but for low-confidence cases we need a human to review or edit the message before sending.",
+    "customer_tier": "team"
+  },
+  {
+    "id": "t-003",
+    "subject": "General question about pipeline examples",
+    "body": "I am new to the project and want to know where to find a simple getting started example.",
+    "customer_tier": "community"
+  }
+]
