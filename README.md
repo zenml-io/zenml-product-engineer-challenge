@@ -151,7 +151,7 @@ The starter tests describe the required contract. The starter suite should begin
 
 ## Deliverables
 
-Submit a private GitHub repo. Add collaborators: `htahir1`, `stefannica`, and `AlexejPenner`.
+Submit a private GitHub repo. Add collaborators: `htahir1`, `schustmi`, `strickvl` and `AlexejPenner`.
 
 Your repository should contain:
 
